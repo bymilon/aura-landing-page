@@ -1,0 +1,28 @@
+name: Feature request
+description: Suggest a focused improvement.
+title: "feat: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Outcome
+      description: What should Aura let users or contributors do?
+    validations:
+      required: true
+  - type: textarea
+    id: rationale
+    attributes:
+      label: Why it matters
+      description: Explain the user or maintainer benefit.
+    validations:
+      required: true
+  - type: textarea
+    id: approach
+    attributes:
+      label: Proposed approach
+      description: Keep this implementation-light unless you already have a patch in mind.
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
